@@ -154,7 +154,6 @@ const displayIssues = (issues) => {
                 </div>
 
             </div>
-<hr>
             <div class="p-4 ">
                 <p>${issue.author}</p>
                 <p class="mt-1">${issue.updatedAt.split("T")[0]}</p>
