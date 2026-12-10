@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub Issues Tracker</title>
 
-     <link rel="shortcut icon" href="./assets/github-logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/github-logo.png" type="image/x-icon">
 
     <!-- daisy ui and tailwindcss-->
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
@@ -24,9 +25,35 @@
     <!-- css connection -->
     <link rel="stylesheet" href="./style/style.css">
 </head>
-<body>
 
-    
-    
+<body>
+    <!-- Navbar section -->
+
+    <section class=" max-w-[1600px]  mx-auto sticky z-10 top-0">
+        <div class="navbar bg-base-100 shadow-sm p-5 md:p-9 mt-0 flex flex-col md:flex-row">
+            <div class="flex-1">
+                <div class="flex items-center gap-2 ">
+                    <img src="./assets/github-logo.png" alt="" class="max-w-9 max-h-9">
+                    <span class="font-semibold text-[1.5rem]">GitHub Issues Tracker</span>
+                </div>
+            </div>
+            <!-- search input -->
+            <div class="flex gap-2 mt-3 md:mt-2">
+                <label class="input input-bordered flex items-center gap-2 bg-white">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input id="input-search" type="text" class="grow" placeholder="Search issues..." />
+                </label>
+
+                <div>
+                    <button id="search-btn"
+                        class="btn font-semibold text-[1.2rem] btn-active btn-primary whitespace-nowrap">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
 </body>
+
 </html>
